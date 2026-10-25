@@ -1,3 +1,11 @@
+$currentUser = [Security.Principal.WindowsIdentity]::GetCurrent()
+$isAdmin = (New-Object Security.Principal.WindowsPrincipal $currentUser).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+
+if (-not $isAdmin) {
+    Start-Process powershell.exe -ArgumentList "-File `"$PSCommandPath`"" -Verb RunAs
+    exit
+}
+
 # Determine paths based on operating system
 if ($IsMacOS) {
     $sourceFile = "$HOME/dotfiles/vscode/settings.json"

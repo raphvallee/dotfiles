@@ -16,6 +16,11 @@
 				"resource": "openrouter",
 				"effect": "allow"
 			},
+			{
+				"action": "provider.use",
+				"resource": "opencode",
+				"effect": "allow"
+			},
 			// { "action": "provider.use", "resource": "lmstudio", "effect": "allow" },
 			// { "action": "provider.use", "resource": "llamacpp-g9v3", "effect": "allow" },
 		]

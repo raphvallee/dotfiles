@@ -1,5 +1,10 @@
 {
   "editor.bracketPairColorization.enabled": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit",
+    "source.organizeImports.biome": "explicit"
+  },
+  "editor.defaultFormatter": "biomejs.biome",
   "editor.detectIndentation": false,
   "editor.guides.bracketPairs": "active",
   "editor.indentSize": 4,
@@ -8,6 +13,7 @@
   "editor.insertSpaces": false,
   "editor.lineHeight": 1.2,
   "editor.mouseWheelZoom": true,
+  "editor.occurrencesHighlight": "off",
   "editor.renderLineHighlightOnlyWhenFocus": true,
   "editor.renderWhitespace": "none",
   "editor.tabSize": 4,
@@ -19,6 +25,7 @@
   "editor.cursorSurroundingLines": 3,
   "editor.fontFamily": "JetBrainsMono Nerd Font",
   "editor.fontSize": 13,
+  "editor.formatOnSave": true,
   "diffEditor.ignoreTrimWhitespace": true,
   "editor.minimap.enabled": false,
   "editor.suggestSelection": "first",
@@ -94,7 +101,7 @@
     "*.w": "$(capture).*.w, I$(capture).w",
     "*.wat": "$(capture).wasm",
     "*.xaml": "$(capture).xaml.cs",
-    "//": "Last update at 9/19/2026, 4:52:20 PM",
+    "//": "Last update at 10/25/2026, 1:36:32 PM",
     "+layout.svelte": "+layout.ts,+layout.js,+layout.server.ts,+layout.server.js,+layout.gql",
     "+page.svelte": "+page.server.ts,+page.server.js,+page.ts,+page.js,+page.gql",
     "AGENTS.md": ".clinerules, .cursorrules, .replit.md, .windsurfrules, AGENT.md, CLAUDE.local.md, CLAUDE.md, GEMINI.md",
@@ -182,6 +189,29 @@
     "wsl.localhost"
   ],
   "security.workspace.trust.untrustedFiles": "open",
+  "copyContext.copyContent.excludeGlobs": [
+    "**/node_modules/**",
+    "**/.vs/**",
+    "**/.vshistory/**",
+    "**/bin/**",
+    "**/obj/**"
+  ],
+  "copyContext.copyTree.excludeGlobs": [
+    "**/node_modules/**",
+    "**/.vs/**",
+    "**/.vshistory/**",
+    "**/bin/**",
+    "**/obj/**"
+  ],
+  "copyContext.enableAnalytics": false,
+  "copyContext.excludeGlobs": [
+    "**/node_modules/**",
+    "**/.vs/**",
+    "**/.vshistory/**",
+    "**/bin/**",
+    "**/obj/**"
+  ],
+  "copyContext.respectGitIgnore": true,
   "git.autofetch": true,
   "git.confirmSync": false,
   "git.enableSmartCommit": true,
@@ -241,8 +271,11 @@
     "usePlaceholders": true
   },
   "js/ts.experimental.useTsgo": true,
+  "js/ts.format.enabled": true,
+  "js/ts.preferences.quoteStyle": "single",
   "js/ts.updateImportsOnFileMove.enabled": "always",
   "json.schemaDownload.trustedDomains": {
+    "https://biomejs.dev": true,
     "https://developer.microsoft.com/json-schemas/": true,
     "https://json-schema.org/": true,
     "https://json.schemastore.org/": true,
@@ -270,6 +303,7 @@
       "name": "ROOT"
     }
   ],
+  "npm.autoDetect": "off",
   "powershell.codeFormatting.preset": "Stroustrup",
   "powershell.codeFormatting.trimWhitespaceAroundPipe": true,
   "powershell.codeFormatting.useCorrectCasing": true,
@@ -321,10 +355,11 @@
     "editor.formatOnSaveMode": "file"
   },
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "biomejs.biome"
   },
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "editor.formatOnSave": true
   },
   "[json]": {
     "editor.defaultFormatter": "vscode.json-language-features"
@@ -348,11 +383,14 @@
     "editor.formatOnType": true
   },
   "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.tabSize": 4
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true
   },
   "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.tabSize": 4
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+    "js/ts.preferences.quoteStyle": "single"
   }
 }

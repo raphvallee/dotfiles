@@ -2,18 +2,11 @@
 
 ## Claude Code
 
-### Skills
+### Setup
 
-- Caveman
+<https://code.claude.com/docs/en/quickstart#step-1-install-claude-code>
 
-``` powershell
-claude plugin marketplace add JuliusBrussee/caveman
-claude plugin install caveman@caveman
-```
-
-### Environment Variables
-
-The following environment variables are required to route traffic through OpenRouter.
+The following environment variables are required in your shell profile to route traffic through OpenRouter.
 
 > Note: Set your OPENROUTER_API_KEY before running Claude CLI commands.
 
@@ -29,6 +22,15 @@ $env:ANTHROPIC_AUTH_TOKEN = $env:OPENROUTER_API_KEY
 ``` shell
 export OPENROUTER_API_KEY="your_openrouter_api_key_here"
 export ANTHROPIC_AUTH_TOKEN="$OPENROUTER_API_KEY"
+```
+
+### Plugins
+
+- Caveman
+
+``` powershell
+claude plugin marketplace add JuliusBrussee/caveman
+claude plugin install caveman@caveman
 ```
 
 ## OpenCode

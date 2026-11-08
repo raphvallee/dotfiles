@@ -14,3 +14,5 @@ Do not use for: refactoring, writing scripts from scratch, debugging business lo
 YOU NEVER USES EM DASHES. Instead, ALWAYS use commas or hyphens.
 
 YOU NEVER ADD AN AGENT'S NAME IN CO AUTHOR FOR COMMITS
+
+YOU NEVER WRITE THAT A PULL REQUEST WAS MADE WITH OPENCODE

@@ -1,77 +1,58 @@
 {
-	"$schema": "https://json.schemastore.org/claude-code-settings.json",
-	"env": {
-		"ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
-		"ANTHROPIC_API_KEY": "",
-		"CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1",
-		"CLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECK": "1",
-		"BASH_DEFAULT_TIMEOUT_MS": "1800000",
-		"BASH_MAX_TIMEOUT_MS": "7200000",
-		"ANTHROPIC_DEFAULT_FABLE_MODEL": "stealth/space-bunny-alpha",
-		"ANTHROPIC_DEFAULT_OPUS_MODEL": "stealth/space-bunny-alpha",
-		"ANTHROPIC_DEFAULT_SONNET_MODEL": "stealth/space-bunny-alpha",
-		"ANTHROPIC_DEFAULT_HAIKU_MODEL": "stealth/space-bunny-alpha",
-		"CLAUDE_CODE_SUBAGENT_MODEL": "stealth/space-bunny-alpha"
-	},
-	"permissions": {
-		"defaultMode": "auto"
-	},
-	"worktree": {
-		"baseRef": "fresh"
-	},
-	"statusLine": {
-		"type": "command",
-		"command": "bunx -y ccstatusline@latest",
-		"padding": 0,
-		"refreshInterval": 10
-	},
-	"enabledPlugins": {
-		"mac-storage-cleaner@mac-storage-cleaner": false,
-		"ralph-loop@claude-plugins-official": true,
-		"caveman@caveman": true,
-		"context7@claude-plugins-official": true,
-		"claude-code-setup@claude-plugins-official": true,
-		"frontend-design@claude-plugins-official": true,
-		"claude-security@claude-plugins-official": true,
-		"skill-creator@claude-plugins-official": true,
-		"playwright@claude-plugins-official": true
-	},
-	"extraKnownMarketplaces": {
-		"caveman": {
-			"source": {
-				"source": "github",
-				"repo": "JuliusBrussee/caveman"
-			},
-			"autoUpdate": true
-		},
-		"mac-storage-cleaner": {
-			"source": {
-				"source": "github",
-				"repo": "JubaKitiashvili/mac-storage-cleaner"
-			},
-			"autoUpdate": true
-		}
-	},
-	"effortLevel": "xhigh",
-	"modelSettings": {
-		"stealth/union-alpha": {
-			"effortLevel": "xhigh"
-		}
-	},
-	"askUserQuestionTimeout": "never",
-	"autoUpdatesChannel": "stable",
-	"minimumVersion": "2.1.229",
-	"autoMemoryEnabled": true,
-	"theme": "dark",
-	"editorMode": "normal",
-	"verbose": false,
-	"preferredNotifChannel": "auto",
-	"autoCompactEnabled": true,
-	"switchModelsOnFlag": true,
-	"autoScrollEnabled": true,
-	"fileCheckpointingEnabled": true,
-	"showTurnDuration": true,
-	"terminalProgressBarEnabled": true,
-	"useAutoModeDuringPlan": true,
-	"skipWorkflowUsageWarning": true
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "CLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECK": "1",
+    "BASH_DEFAULT_TIMEOUT_MS": "1800000",
+    "BASH_MAX_TIMEOUT_MS": "7200000"
+  },
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "haiku",
+  "worktree": {
+    "baseRef": "fresh"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bunx -y ccstatusline@latest",
+    "padding": 0,
+    "refreshInterval": 10
+  },
+  "enabledPlugins": {
+    "caveman@caveman": true,
+    "context7@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      },
+      "autoUpdate": true
+    }
+  },
+  "effortLevel": "xhigh",
+  "askUserQuestionTimeout": "never",
+  "autoUpdatesChannel": "stable",
+  "minimumVersion": "2.1.229",
+  "autoMemoryEnabled": false,
+  "skipWorkflowUsageWarning": true,
+  "theme": "dark",
+  "editorMode": "normal",
+  "verbose": false,
+  "preferredNotifChannel": "auto",
+  "autoCompactEnabled": true,
+  "switchModelsOnFlag": true,
+  "autoScrollEnabled": true,
+  "fileCheckpointingEnabled": true,
+  "showTurnDuration": true,
+  "terminalProgressBarEnabled": true,
+  "useAutoModeDuringPlan": true,
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "xhigh"
+    }
+  }
 }

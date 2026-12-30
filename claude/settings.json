@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
     "CLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECK": "1",
-    "BASH_DEFAULT_TIMEOUT_MS": "1800000",
+    "BASH_DEFAULT_TIMEOUT_MS": "600000",
     "BASH_MAX_TIMEOUT_MS": "7200000"
   },
   "permissions": {
@@ -34,8 +34,13 @@
     }
   },
   "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
   "askUserQuestionTimeout": "never",
-  "autoUpdatesChannel": "stable",
+  "autoUpdatesChannel": "latest",
   "minimumVersion": "2.1.229",
   "autoMemoryEnabled": false,
   "skipWorkflowUsageWarning": true,
@@ -50,9 +55,5 @@
   "showTurnDuration": true,
   "terminalProgressBarEnabled": true,
   "useAutoModeDuringPlan": true,
-  "modelSettings": {
-    "claude-haiku-5-5": {
-      "effortLevel": "xhigh"
-    }
-  }
+  "skipDangerousModePermissionPrompt": true
 }

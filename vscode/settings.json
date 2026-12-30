@@ -35,6 +35,9 @@
   "files.autoSaveWorkspaceFilesOnly": false,
   "files.defaultLanguage": "",
   "files.refactoring.autoSave": true,
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  },
   "workbench.productIconTheme": "jetbrains-product-icon-theme",
   "workbench.remoteIndicator.showExtensionRecommendations": false,
   "workbench.secondarySideBar.defaultVisibility": "hidden",
@@ -101,7 +104,7 @@
     "*.w": "$(capture).*.w, I$(capture).w",
     "*.wat": "$(capture).wasm",
     "*.xaml": "$(capture).xaml.cs",
-    "//": "Last update at 10/30/2026, 8:38:01 PM",
+    "//": "Last update at 12/25/2026, 9:53:50 AM",
     "+layout.svelte": "+layout.ts,+layout.js,+layout.server.ts,+layout.server.js,+layout.gql",
     "+page.svelte": "+page.server.ts,+page.server.js,+page.ts,+page.js,+page.gql",
     "AGENTS.md": ".clinerules, .cursorrules, .replit.md, .windsurfrules, AGENT.md, CLAUDE.local.md, CLAUDE.md, GEMINI.md",

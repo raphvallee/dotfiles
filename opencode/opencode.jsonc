@@ -1,15 +1,15 @@
 {
 	"$schema": "https://opencode.ai/config.json",
-	"plugins": [
-		{
-			"package": "D:/t3-projects/opencode-openrouter-optimizer",
-			"options": {
-				"debug": true,
-				"keepAtLeastN": 2,
-				"debugBlacklistReasons": true
-			},
-		}
-	],
+	// "plugins": [
+	// 	{
+	// 		"package": "D:/t3-projects/opencode-openrouter-optimizer",
+	// 		"options": {
+	// 			"debug": true,
+	// 			"keepAtLeastN": 2,
+	// 			"debugBlacklistReasons": true
+	// 		},
+	// 	}
+	// ],
 	"lsp": true,
 	"formatter": true,
 	"model": "openrouter/z.ai/glm-5.3-flash",
@@ -31,12 +31,16 @@
 				"resource": "opencode",
 				"effect": "allow"
 			},
+			{
+				"action": "provider.use",
+				"resource": "Meta",
+				"effect": "allow"
+			},
 			// { "action": "provider.use", "resource": "lmstudio", "effect": "allow" },
 			// { "action": "provider.use", "resource": "llamacpp-g9v3", "effect": "allow" },
 		]
 	},
 	"username": "Raph",
-	"shell": "pwsh",
 	"update": "auto",
 	"providers": {
 		"lmstudio": {

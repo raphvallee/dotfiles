@@ -1,9 +1,12 @@
-$currentUser = [Security.Principal.WindowsIdentity]::GetCurrent()
-$isAdmin = (New-Object Security.Principal.WindowsPrincipal $currentUser).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+# Creating a symbolic link needs admin rights on Windows, but not on macOS
+if (-not $IsMacOS) {
+    $currentUser = [Security.Principal.WindowsIdentity]::GetCurrent()
+    $isAdmin = (New-Object Security.Principal.WindowsPrincipal $currentUser).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 
-if (-not $isAdmin) {
-    Start-Process powershell.exe -ArgumentList "-File `"$PSCommandPath`"" -Verb RunAs
-    exit
+    if (-not $isAdmin) {
+        Start-Process powershell.exe -ArgumentList "-File `"$PSCommandPath`"" -Verb RunAs
+        exit
+    }
 }
 
 # Determine paths based on operating system
